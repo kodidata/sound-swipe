@@ -1,4 +1,4 @@
-import { Disc3, Library, Flame } from "lucide-react";
+import { Disc3, Library, Flame, Users } from "lucide-react";
 import { Link, useLocation } from "react-router-dom";
 import { cn } from "@/lib/utils";
 
@@ -13,11 +13,12 @@ export function AppHeader() {
             <div className="absolute inset-[35%] rounded-full bg-gradient-tinder" />
           </div>
           <span className="font-display text-xl font-black tracking-tight">
-            Sound <span className="text-gradient-tinder">Swipe</span>
+            Tune<span className="text-gradient-tinder">Swipe</span>
           </span>
         </Link>
         <nav className="flex items-center gap-1">
           <NavBtn to="/" active={pathname === "/"} icon={<Flame className="h-4 w-4" />} label="Discover" />
+          <NavBtn to="/friends" active={pathname === "/friends"} icon={<Users className="h-4 w-4" />} label="Friends" />
           <NavBtn to="/library" active={pathname === "/library"} icon={<Library className="h-4 w-4" />} label="Library" />
         </nav>
       </div>

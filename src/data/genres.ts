@@ -2,7 +2,7 @@ import type { Genre } from "@/types/music";
 
 // Deezer genre IDs from https://api.deezer.com/genre
 export const GENRES: Genre[] = [
-  { id: "all",        name: "All Mix",     emoji: "🎧", deezerId: 0,   query: "top hits",     gradient: "from-rose-500 via-fuchsia-500 to-violet-500" },
+  { id: "all",        name: "All Mix",     emoji: "🎧", deezerId: 0,   query: "flipturn",     gradient: "from-rose-500 via-fuchsia-500 to-violet-500" },
   { id: "pop",        name: "Pop",         emoji: "💖", deezerId: 132, query: "pop hits",     gradient: "from-pink-500 to-rose-500" },
   { id: "rock",       name: "Rock",        emoji: "🎸", deezerId: 152, query: "rock anthem",  gradient: "from-stone-700 to-red-700" },
   { id: "rap",        name: "Rap / Hip-Hop", emoji: "🎤", deezerId: 116, query: "hip hop",    gradient: "from-amber-600 to-yellow-500" },

@@ -13,7 +13,7 @@ export function AppHeader() {
             <div className="absolute inset-[35%] rounded-full bg-gradient-tinder" />
           </div>
           <span className="font-display text-xl font-black tracking-tight">
-            Tune<span className="text-gradient-tinder">Swipe</span>
+            Sound <span className="text-gradient-tinder">Swipe</span>
           </span>
         </Link>
         <nav className="flex items-center gap-1">

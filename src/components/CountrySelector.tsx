@@ -18,7 +18,6 @@ export function CountrySelector({ value, onChange }: Props) {
   const quick = COUNTRIES.filter((c) => QUICK.includes(c.code)).sort(
     (a, b) => QUICK.indexOf(a.code) - QUICK.indexOf(b.code),
   );
-  const marqueeCountries = [...COUNTRIES, ...COUNTRIES];
 
   const filtered = q.trim()
     ? COUNTRIES.filter((c) => c.name.toLowerCase().includes(q.trim().toLowerCase()))
@@ -48,7 +47,7 @@ export function CountrySelector({ value, onChange }: Props) {
                     : "border-border bg-card/80 text-muted-foreground hover:text-foreground",
                 )}
               >
-                <span className="text-base leading-none" aria-hidden>{c.flag}</span>
+                <CountryFlag code={c.code} />
                 <span>{c.name.split(" / ")[0]}</span>
               </button>
             );
@@ -71,7 +70,7 @@ export function CountrySelector({ value, onChange }: Props) {
           onClick={() => setOpen(true)}
           className="flex items-center gap-2 rounded-full bg-foreground text-background px-3 py-2 text-xs font-bold whitespace-nowrap shadow-sm shrink-0"
         >
-          <span className="text-base leading-none" aria-hidden>{current.flag}</span>
+          <CountryFlag code={current.code} />
           <span className="truncate max-w-[120px]">{current.name}</span>
           <ChevronDown className="h-3.5 w-3.5 shrink-0" />
         </button>
@@ -151,7 +150,7 @@ export function CountrySelector({ value, onChange }: Props) {
                           : "border-border bg-card hover:bg-muted/50",
                       )}
                     >
-                      <span className="text-2xl leading-none shrink-0" aria-hidden>{c.flag}</span>
+                      <CountryFlag code={c.code} large />
                       <span className="font-semibold text-sm truncate">{c.name}</span>
                     </button>
                   );
@@ -168,5 +167,26 @@ export function CountrySelector({ value, onChange }: Props) {
         )}
       </AnimatePresence>
     </div>
+  );
+}
+
+function CountryFlag({ code, large = false }: { code: string; large?: boolean }) {
+  if (code === "us") {
+    return <Globe2 className={cn("shrink-0", large ? "h-6 w-6" : "h-4 w-4")} aria-hidden="true" />;
+  }
+
+  return (
+    <img
+      src={`https://flagcdn.com/${large ? "w40" : "w20"}/${code}.png`}
+      alt=""
+      aria-hidden="true"
+      loading="lazy"
+      decoding="async"
+      referrerPolicy="no-referrer"
+      className={cn(
+        "shrink-0 rounded-[2px] object-cover",
+        large ? "h-6 w-8" : "h-4 w-5",
+      )}
+    />
   );
 }

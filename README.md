@@ -1,93 +1,71 @@
 # 🎵 SoundSwipe
 
-TuneSwipe is a sleek music discovery app built with React, TypeScript, and Tailwind CSS. It blends a Tinder-like swipe flow with a record-collector vibe to help users discover new songs, save favorites, and build a personal library of tracks they actually love.
+### Find your next favorite song, one swipe at a time.
 
-## ✨ What makes it special
+SoundSwipe makes discovering music feel quick, personal, and fun. Choose a genre and a country, explore a stream of tracks, and listen to previews as you go. When a song catches your attention, save it to your library or mark it as a favorite. Not your style? Skip it and keep exploring.
 
-- 🎧 Swipe-based music discovery
-- ❤️ Love tracks you want to keep
-- ⭐ Save tracks for later
-- 🌍 Browse by country and genre
-- 📚 Keep a personalized library
-- 🎶 Instant audio previews
-- 💎 Premium dark-and-warm vinyl-inspired design
+## 🎧 What you can do
 
-## 🧩 Core idea
+- 🌍 **Explore by country** — Discover tracks connected to different places and music scenes.
+- 🎸 **Choose a genre** — Focus your discovery on the styles you enjoy.
+- ↔️ **Swipe through tracks** — Make quick choices as each song appears: love it, save it for later, or skip it.
+- ▶️ **Preview music** — Listen to a short audio preview before deciding.
+- ❤️ **Keep your favorites** — Collect the tracks you love in a personal library.
+- ⭐ **Save songs for later** — Keep interesting discoveries close at hand.
+- 📚 **Manage your library** — Revisit saved tracks and browse your collection.
 
-TuneSwipe turns music discovery into a quick, playful experience:
+## ✨ How it works
 
-1. Choose a genre
-2. Select a country/music origin
-3. Swipe through a curated track queue
-4. Love, save, or skip each track
-5. Keep the songs that match your taste in your library
+1. Pick a genre and a country.
+2. Browse the track suggestions.
+3. Preview each song and swipe to make your choice.
+4. Save the tracks you like and return to them in your library.
 
-It feels like combining a music app, a recommendation engine, and a stylish swipe interface into one product.
+SoundSwipe is made for those moments when you want something new to listen to, but don’t want to spend ages searching. Explore at your own pace and let each swipe take you to another sound.
 
-## 🛠️ Tech stack
+## 🚀 Future ideas
 
-- React + TypeScript
-- Vite
-- Tailwind CSS
-- Framer Motion
-- iTunes Search API
-- shadcn/ui inspired component patterns
+Some possibilities for where SoundSwipe could go next:
 
-## 🚀 Getting started
-
-### Install dependencies
-
-```bash
-npm install
-```
-
-### Run locally
-
-```bash
-npm run dev
-```
-
-### Production build
-
-```bash
-npm run build
-```
-
-### Run tests
-
-```bash
-npm run test
-```
-
-## 📁 Project flow
-
-- Discover page: swipe through tracks
-- Library page: review saved songs and genre filters
-- Track detail modal: preview, open links, and manage actions
-- Local storage: remembers swipe history and library state
-
-## 🎨 Design direction
-
-TuneSwipe follows a premium aesthetic inspired by:
-
-- vinyl records
-- warm paper textures
-- modern music branding
-- high-contrast swipe interactions
-- luxe minimal UI language
-
-## 🔥 Notes
-
-This project is designed as a polished music-discovery prototype and stores user preferences directly in the browser for a fast, lightweight experience.
-
-## 🧠 Future ideas
-
-- 🔐 user accounts and cloud sync
-- 🎯 smarter recommendation logic
-- 📊 listening analytics and stats
-- 🕺 social sharing of music taste
-- 🎵 podcast and artist discovery modes
+- 🔐 User accounts and cloud sync, so your library can follow you across devices.
+- 🎯 Smarter recommendations that learn from the tracks you love or skip.
+- 📊 Listening insights and discovery stats.
+- 🫶 Share your music taste and favorite finds with friends.
+- 🎙️ Explore artists, albums, and podcasts alongside tracks.
 
 ---
 
-Built for music lovers who want a faster, more fun way to explore tracks.
+# 🎵 SoundSwipe
+
+### იპოვე შენი შემდეგი საყვარელი სიმღერა — თითო სრიალით.
+
+SoundSwipe მუსიკის აღმოჩენას სწრაფ, პირად და სახალისო გამოცდილებად აქცევს. აირჩიე ჟანრი და ქვეყანა, დაათვალიერე შემოთავაზებული ტრეკები და მოსმენისას მოუსმინე მათ მოკლე ჩანაწერებს. თუ სიმღერა მოგეწონა, შეინახე შენს ბიბლიოთეკაში ან მონიშნე რჩეულად. თუ შენი სტილი არ არის, გამოტოვე და განაგრძე ძიება.
+
+## 🎧 რისი გაკეთება შეგიძლია
+
+- 🌍 **მოუსმინო სხვადასხვა ქვეყნის მუსიკას** — აღმოაჩინე სხვადასხვა ადგილისა და მუსიკალური სცენის ტრეკები.
+- 🎸 **აირჩიო ჟანრი** — ძიება შენთვის სასურველ მუსიკალურ მიმართულებაზე მიმართე.
+- ↔️ **დაათვალიერო ტრეკები სრიალით** — სწრაფად გადაწყვიტე, მოგწონს, მოგვიანებით მოსასმენად ინახავ თუ გამოტოვებ სიმღერას.
+- ▶️ **მოუსმინო სიმღერის მოკლე მონაკვეთს** — გადაწყვეტილებამდე შეამოწმე, მოგწონს თუ არა ტრეკი.
+- ❤️ **შეაგროვო რჩეული სიმღერები** — საყვარელი ტრეკები პირად ბიბლიოთეკაში მოათავსე.
+- ⭐ **შეინახო სიმღერები მოგვიანებით** — საინტერესო აღმოჩენები გქონდეს ხელთ.
+- 📚 **მართო შენი ბიბლიოთეკა** — დაუბრუნდი შენახულ ტრეკებს და დაათვალიერე კოლექცია.
+
+## ✨ როგორ მუშაობს
+
+1. აირჩიე ჟანრი და ქვეყანა.
+2. დაათვალიერე შემოთავაზებული ტრეკები.
+3. მოუსმინე თითოეულ სიმღერას და სრიალით აირჩიე, რას უზამ.
+4. შეინახე სასურველი ტრეკები და მოგვიანებით ბიბლიოთეკაში დაუბრუნდი.
+
+SoundSwipe მათთვისაა, ვისაც ახალი მუსიკის მოსმენა უნდა, მაგრამ ძიებაში დიდი დროის დახარჯვა არ სურს. აღმოაჩინე მუსიკა შენს ტემპში — ყოველი სრიალი ახალ ხმასთან მიგიყვანს.
+
+## 🚀 სამომავლო იდეები
+
+რაში შეიძლება განვითარდეს SoundSwipe მომავალში:
+
+- 🔐 მომხმარებლის ანგარიშები და ღრუბლოვანი სინქრონიზაცია, რომ ბიბლიოთეკა სხვადასხვა მოწყობილობაზე ხელმისაწვდომი იყოს.
+- 🎯 უფრო ჭკვიანი რეკომენდაციები, რომლებიც გაითვალისწინებს შენს რჩეულ და გამოტოვებულ ტრეკებს.
+- 📊 მოსმენის სტატისტიკა და აღმოჩენილი მუსიკის მიმოხილვა.
+- 🫶 მეგობრებთან მუსიკალური გემოვნებისა და რჩეული აღმოჩენების გაზიარება.
+- 🎙️ არტისტების, ალბომებისა და პოდკასტების აღმოჩენა ტრეკებთან ერთად.

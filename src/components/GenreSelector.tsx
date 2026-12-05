@@ -135,11 +135,11 @@ export function GenreSelector({ value, onChange }: Props) {
               </div>
 
               <div className="grid grid-cols-2 sm:grid-cols-3 gap-2.5 p-4 overflow-y-auto">
-                {marqueeGenres.map((g, index) => {
+                {GENRES.map((g) => {
                   const active = g.id === value;
                   return (
                     <motion.button
-                      key={`${g.id}-${index}`}
+                      key={g.id}
                       type="button"
                       onClick={() => handlePick(g.id)}
                       whileTap={{ scale: 0.96 }}
